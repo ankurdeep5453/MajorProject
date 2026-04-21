@@ -91,7 +91,7 @@ Frontend
 Backend
 
 - Node.js + Express.js
-- MongoDB
+- MySQL
 
 Tools & Libraries
 
